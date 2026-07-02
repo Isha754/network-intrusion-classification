@@ -29,6 +29,3 @@ Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn
 
 EDA and preprocessing are complete. Next phase: train and evaluate classification models (e.g. Random Forest, Logistic Regression) on the cleaned dataset using the features identified above, and report accuracy/precision/recall on a held-out test split.
 
-## Author
-
-Isha Minocha
